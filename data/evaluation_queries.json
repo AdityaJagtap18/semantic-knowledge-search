@@ -1,0 +1,102 @@
+[
+  {
+    "id": "Q01",
+    "query": "How do I handle failed Kafka consumers?",
+    "expected_documents": ["kafka_design.md", "kafka_api.md", "kafka_configuration.md"]
+  },
+  {
+    "id": "Q02",
+    "query": "How does PostgreSQL handle transactions?",
+    "expected_documents": ["postgresql_transactions.md", "postgresql_mvcc_intro.md", "postgresql_transaction_iso.md"]
+  },
+  {
+    "id": "Q03",
+    "query": "How does Python manage exceptions?",
+    "expected_documents": ["python_errors_exceptions.md"]
+  },
+  {
+    "id": "Q04",
+    "query": "How does Spark perform distributed processing?",
+    "expected_documents": ["spark_rdd_programming.md", "spark_cluster_overview.md"]
+  },
+  {
+    "id": "Q05",
+    "query": "What happens when a Kafka consumer group rebalances?",
+    "expected_documents": ["kafka_design.md", "kafka_implementation.md", "kafka_configuration.md"]
+  },
+  {
+    "id": "Q06",
+    "query": "How does Multiversion Concurrency Control (MVCC) work in PostgreSQL?",
+    "expected_documents": ["postgresql_mvcc_intro.md", "postgresql_transaction_iso.md"]
+  },
+  {
+    "id": "Q07",
+    "query": "What index types are supported in PostgreSQL?",
+    "expected_documents": ["postgresql_indexes_types.md", "postgresql_indexes_intro.md"]
+  },
+  {
+    "id": "Q08",
+    "query": "How do I use EXPLAIN ANALYZE to inspect query execution plans in PostgreSQL?",
+    "expected_documents": ["postgresql_using_explain.md"]
+  },
+  {
+    "id": "Q09",
+    "query": "Why is routine VACUUM necessary in PostgreSQL?",
+    "expected_documents": ["postgresql_vacuuming.md", "postgresql_mvcc_intro.md"]
+  },
+  {
+    "id": "Q10",
+    "query": "How does Write-Ahead Logging (WAL) ensure crash recovery in PostgreSQL?",
+    "expected_documents": ["postgresql_wal_intro.md"]
+  },
+  {
+    "id": "Q11",
+    "query": "How do coroutines and tasks work in Python asyncio?",
+    "expected_documents": ["python_asyncio.md"]
+  },
+  {
+    "id": "Q12",
+    "query": "How do Python dataclasses reduce boilerplate for storing data?",
+    "expected_documents": ["python_dataclasses.md"]
+  },
+  {
+    "id": "Q13",
+    "query": "How should I configure Python logging handlers and formatters?",
+    "expected_documents": ["python_logging.md"]
+  },
+  {
+    "id": "Q14",
+    "query": "How does Python inheritance and method resolution order work in classes?",
+    "expected_documents": ["python_classes.md"]
+  },
+  {
+    "id": "Q15",
+    "query": "How does Apache Kafka replicate partitions and handle leader election?",
+    "expected_documents": ["kafka_design.md", "kafka_implementation.md"]
+  },
+  {
+    "id": "Q16",
+    "query": "How does Kafka Connect integrate external data systems with Kafka?",
+    "expected_documents": ["kafka_connect.md"]
+  },
+  {
+    "id": "Q17",
+    "query": "How does Kafka Streams process stateful transformations and windowing?",
+    "expected_documents": ["kafka_streams_architecture.md"]
+  },
+  {
+    "id": "Q18",
+    "query": "How does Spark Structured Streaming handle event-time watermarks?",
+    "expected_documents": ["spark_structured_streaming.md"]
+  },
+  {
+    "id": "Q19",
+    "query": "How can I tune Spark memory management and serialization performance?",
+    "expected_documents": ["spark_tuning.md", "spark_configuration.md"]
+  },
+  {
+    "id": "Q20",
+    "query": "How do I submit a Spark application to a cluster with spark-submit?",
+    "expected_documents": ["spark_submitting_apps.md", "spark_cluster_overview.md"]
+  }
+]

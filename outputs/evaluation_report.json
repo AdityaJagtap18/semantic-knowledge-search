@@ -1,0 +1,503 @@
+{
+  "total_queries": 20,
+  "recall_at_5": 1.0,
+  "recall_at_10": 1.0,
+  "mrr": 0.9125,
+  "avg_latency_ms": 36.96,
+  "note": "Relevance labels were manually prepared for this demonstration dataset.",
+  "results": [
+    {
+      "query_id": "Q01",
+      "query": "How do I handle failed Kafka consumers?",
+      "expected_documents": [
+        "kafka_design.md",
+        "kafka_api.md",
+        "kafka_configuration.md"
+      ],
+      "retrieved_documents": [
+        "kafka_design.md",
+        "kafka_design.md",
+        "kafka_design.md",
+        "kafka_design.md",
+        "kafka_design.md",
+        "kafka_api.md",
+        "kafka_design.md",
+        "kafka_implementation.md",
+        "kafka_ops.md",
+        "kafka_ops.md"
+      ],
+      "top_1_score": 0.6512,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 135.89
+    },
+    {
+      "query_id": "Q02",
+      "query": "How does PostgreSQL handle transactions?",
+      "expected_documents": [
+        "postgresql_transactions.md",
+        "postgresql_mvcc_intro.md",
+        "postgresql_transaction_iso.md"
+      ],
+      "retrieved_documents": [
+        "postgresql_transactions.md",
+        "postgresql_transactions.md",
+        "postgresql_transaction_iso.md",
+        "postgresql_wal_intro.md",
+        "postgresql_transaction_iso.md",
+        "postgresql_transaction_iso.md",
+        "postgresql_transaction_iso.md",
+        "postgresql_vacuuming.md",
+        "postgresql_mvcc_intro.md",
+        "postgresql_vacuuming.md"
+      ],
+      "top_1_score": 0.7244,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 11.75
+    },
+    {
+      "query_id": "Q03",
+      "query": "How does Python manage exceptions?",
+      "expected_documents": [
+        "python_errors_exceptions.md"
+      ],
+      "retrieved_documents": [
+        "python_errors_exceptions.md",
+        "python_errors_exceptions.md",
+        "python_errors_exceptions.md",
+        "python_errors_exceptions.md",
+        "python_errors_exceptions.md",
+        "python_errors_exceptions.md",
+        "python_errors_exceptions.md",
+        "python_errors_exceptions.md",
+        "python_errors_exceptions.md",
+        "python_errors_exceptions.md"
+      ],
+      "top_1_score": 0.7244,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 12.18
+    },
+    {
+      "query_id": "Q04",
+      "query": "How does Spark perform distributed processing?",
+      "expected_documents": [
+        "spark_rdd_programming.md",
+        "spark_cluster_overview.md"
+      ],
+      "retrieved_documents": [
+        "spark_rdd_programming.md",
+        "spark_cluster_overview.md",
+        "spark_structured_streaming.md",
+        "spark_tuning.md",
+        "spark_tuning.md",
+        "spark_tuning.md",
+        "spark_rdd_programming.md",
+        "spark_rdd_programming.md",
+        "spark_rdd_programming.md",
+        "spark_rdd_programming.md"
+      ],
+      "top_1_score": 0.7031,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 14.46
+    },
+    {
+      "query_id": "Q05",
+      "query": "What happens when a Kafka consumer group rebalances?",
+      "expected_documents": [
+        "kafka_design.md",
+        "kafka_implementation.md",
+        "kafka_configuration.md"
+      ],
+      "retrieved_documents": [
+        "kafka_ops.md",
+        "kafka_ops.md",
+        "kafka_ops.md",
+        "kafka_implementation.md",
+        "kafka_design.md",
+        "kafka_design.md",
+        "kafka_design.md",
+        "kafka_design.md",
+        "kafka_api.md",
+        "kafka_design.md"
+      ],
+      "top_1_score": 0.7379,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.25,
+      "latency_ms": 43.79
+    },
+    {
+      "query_id": "Q06",
+      "query": "How does Multiversion Concurrency Control (MVCC) work in PostgreSQL?",
+      "expected_documents": [
+        "postgresql_mvcc_intro.md",
+        "postgresql_transaction_iso.md"
+      ],
+      "retrieved_documents": [
+        "postgresql_mvcc_intro.md",
+        "postgresql_transaction_iso.md",
+        "postgresql_transaction_iso.md",
+        "postgresql_transactions.md",
+        "postgresql_transaction_iso.md",
+        "postgresql_transaction_iso.md",
+        "postgresql_transactions.md",
+        "postgresql_transaction_iso.md",
+        "postgresql_transaction_iso.md",
+        "postgresql_transaction_iso.md"
+      ],
+      "top_1_score": 0.7201,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 35.83
+    },
+    {
+      "query_id": "Q07",
+      "query": "What index types are supported in PostgreSQL?",
+      "expected_documents": [
+        "postgresql_indexes_types.md",
+        "postgresql_indexes_intro.md"
+      ],
+      "retrieved_documents": [
+        "postgresql_indexes_types.md",
+        "postgresql_indexes_intro.md",
+        "postgresql_indexes_intro.md",
+        "postgresql_indexes_intro.md",
+        "postgresql_indexes_types.md",
+        "postgresql_partitioning.md",
+        "postgresql_indexes_types.md",
+        "postgresql_partitioning.md",
+        "postgresql_using_explain.md",
+        "postgresql_transaction_iso.md"
+      ],
+      "top_1_score": 0.7908,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 29.2
+    },
+    {
+      "query_id": "Q08",
+      "query": "How do I use EXPLAIN ANALYZE to inspect query execution plans in PostgreSQL?",
+      "expected_documents": [
+        "postgresql_using_explain.md"
+      ],
+      "retrieved_documents": [
+        "postgresql_using_explain.md",
+        "postgresql_using_explain.md",
+        "postgresql_using_explain.md",
+        "postgresql_using_explain.md",
+        "postgresql_using_explain.md",
+        "postgresql_using_explain.md",
+        "spark_sql_performance.md",
+        "postgresql_using_explain.md",
+        "postgresql_using_explain.md",
+        "postgresql_using_explain.md"
+      ],
+      "top_1_score": 0.6611,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 23.2
+    },
+    {
+      "query_id": "Q09",
+      "query": "Why is routine VACUUM necessary in PostgreSQL?",
+      "expected_documents": [
+        "postgresql_vacuuming.md",
+        "postgresql_mvcc_intro.md"
+      ],
+      "retrieved_documents": [
+        "postgresql_vacuuming.md",
+        "postgresql_vacuuming.md",
+        "postgresql_vacuuming.md",
+        "postgresql_vacuuming.md",
+        "postgresql_vacuuming.md",
+        "postgresql_vacuuming.md",
+        "postgresql_vacuuming.md",
+        "postgresql_vacuuming.md",
+        "postgresql_vacuuming.md",
+        "postgresql_vacuuming.md"
+      ],
+      "top_1_score": 0.7554,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 102.03
+    },
+    {
+      "query_id": "Q10",
+      "query": "How does Write-Ahead Logging (WAL) ensure crash recovery in PostgreSQL?",
+      "expected_documents": [
+        "postgresql_wal_intro.md"
+      ],
+      "retrieved_documents": [
+        "postgresql_wal_intro.md",
+        "postgresql_wal_intro.md",
+        "postgresql_mvcc_intro.md",
+        "postgresql_transaction_iso.md",
+        "postgresql_transactions.md",
+        "postgresql_transaction_iso.md",
+        "postgresql_transactions.md",
+        "postgresql_transaction_iso.md",
+        "postgresql_vacuuming.md",
+        "postgresql_vacuuming.md"
+      ],
+      "top_1_score": 0.7958,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 12.22
+    },
+    {
+      "query_id": "Q11",
+      "query": "How do coroutines and tasks work in Python asyncio?",
+      "expected_documents": [
+        "python_asyncio.md"
+      ],
+      "retrieved_documents": [
+        "python_asyncio.md",
+        "python_asyncio.md",
+        "python_asyncio.md",
+        "python_asyncio.md",
+        "python_asyncio.md",
+        "python_asyncio.md",
+        "python_asyncio.md",
+        "python_asyncio.md",
+        "python_asyncio.md",
+        "python_asyncio.md"
+      ],
+      "top_1_score": 0.8779,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 17.52
+    },
+    {
+      "query_id": "Q12",
+      "query": "How do Python dataclasses reduce boilerplate for storing data?",
+      "expected_documents": [
+        "python_dataclasses.md"
+      ],
+      "retrieved_documents": [
+        "python_classes.md",
+        "python_dataclasses.md",
+        "python_dataclasses.md",
+        "python_classes.md",
+        "python_dataclasses.md",
+        "python_dataclasses.md",
+        "python_classes.md",
+        "python_dataclasses.md",
+        "python_classes.md",
+        "python_dataclasses.md"
+      ],
+      "top_1_score": 0.6495,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.5,
+      "latency_ms": 19.12
+    },
+    {
+      "query_id": "Q13",
+      "query": "How should I configure Python logging handlers and formatters?",
+      "expected_documents": [
+        "python_logging.md"
+      ],
+      "retrieved_documents": [
+        "python_logging.md",
+        "python_logging.md",
+        "python_logging.md",
+        "python_logging.md",
+        "python_logging.md",
+        "python_logging.md",
+        "python_logging.md",
+        "python_logging.md",
+        "python_logging.md",
+        "python_logging.md"
+      ],
+      "top_1_score": 0.788,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 54.52
+    },
+    {
+      "query_id": "Q14",
+      "query": "How does Python inheritance and method resolution order work in classes?",
+      "expected_documents": [
+        "python_classes.md"
+      ],
+      "retrieved_documents": [
+        "python_classes.md",
+        "python_classes.md",
+        "python_classes.md",
+        "python_classes.md",
+        "python_dataclasses.md",
+        "python_classes.md",
+        "python_typing.md",
+        "python_dataclasses.md",
+        "python_dataclasses.md",
+        "python_classes.md"
+      ],
+      "top_1_score": 0.6855,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 50.74
+    },
+    {
+      "query_id": "Q15",
+      "query": "How does Apache Kafka replicate partitions and handle leader election?",
+      "expected_documents": [
+        "kafka_design.md",
+        "kafka_implementation.md"
+      ],
+      "retrieved_documents": [
+        "kafka_design.md",
+        "kafka_design.md",
+        "kafka_design.md",
+        "kafka_design.md",
+        "kafka_design.md",
+        "kafka_streams_architecture.md",
+        "kafka_design.md",
+        "kafka_implementation.md",
+        "kafka_introduction.md",
+        "kafka_ops.md"
+      ],
+      "top_1_score": 0.7027,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 24.95
+    },
+    {
+      "query_id": "Q16",
+      "query": "How does Kafka Connect integrate external data systems with Kafka?",
+      "expected_documents": [
+        "kafka_connect.md"
+      ],
+      "retrieved_documents": [
+        "kafka_api.md",
+        "kafka_connect.md",
+        "kafka_introduction.md",
+        "kafka_api.md",
+        "kafka_introduction.md",
+        "kafka_design.md",
+        "kafka_streams_architecture.md",
+        "kafka_security.md",
+        "kafka_introduction.md",
+        "kafka_introduction.md"
+      ],
+      "top_1_score": 0.6829,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.5,
+      "latency_ms": 81.46
+    },
+    {
+      "query_id": "Q17",
+      "query": "How does Kafka Streams process stateful transformations and windowing?",
+      "expected_documents": [
+        "kafka_streams_architecture.md"
+      ],
+      "retrieved_documents": [
+        "kafka_streams_architecture.md",
+        "kafka_streams_architecture.md",
+        "kafka_streams_architecture.md",
+        "kafka_design.md",
+        "kafka_introduction.md",
+        "kafka_streams_architecture.md",
+        "kafka_design.md",
+        "kafka_introduction.md",
+        "kafka_streams_architecture.md",
+        "spark_structured_streaming.md"
+      ],
+      "top_1_score": 0.6981,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 12.22
+    },
+    {
+      "query_id": "Q18",
+      "query": "How does Spark Structured Streaming handle event-time watermarks?",
+      "expected_documents": [
+        "spark_structured_streaming.md"
+      ],
+      "retrieved_documents": [
+        "spark_structured_streaming.md",
+        "spark_structured_streaming.md",
+        "spark_structured_streaming.md",
+        "spark_structured_streaming.md",
+        "spark_structured_streaming.md",
+        "spark_structured_streaming.md",
+        "spark_structured_streaming.md",
+        "spark_structured_streaming.md",
+        "spark_structured_streaming.md",
+        "spark_structured_streaming.md"
+      ],
+      "top_1_score": 0.739,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 17.64
+    },
+    {
+      "query_id": "Q19",
+      "query": "How can I tune Spark memory management and serialization performance?",
+      "expected_documents": [
+        "spark_tuning.md",
+        "spark_configuration.md"
+      ],
+      "retrieved_documents": [
+        "spark_tuning.md",
+        "spark_tuning.md",
+        "spark_tuning.md",
+        "spark_tuning.md",
+        "spark_sql_performance.md",
+        "spark_configuration.md",
+        "spark_monitoring.md",
+        "spark_configuration.md",
+        "spark_tuning.md",
+        "spark_tuning.md"
+      ],
+      "top_1_score": 0.7859,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 17.62
+    },
+    {
+      "query_id": "Q20",
+      "query": "How do I submit a Spark application to a cluster with spark-submit?",
+      "expected_documents": [
+        "spark_submitting_apps.md",
+        "spark_cluster_overview.md"
+      ],
+      "retrieved_documents": [
+        "spark_submitting_apps.md",
+        "spark_submitting_apps.md",
+        "spark_rdd_programming.md",
+        "spark_cluster_overview.md",
+        "spark_rdd_programming.md",
+        "spark_submitting_apps.md",
+        "spark_submitting_apps.md",
+        "spark_rdd_programming.md",
+        "spark_rdd_programming.md",
+        "spark_cluster_overview.md"
+      ],
+      "top_1_score": 0.7838,
+      "hit_at_5": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 22.8
+    }
+  ]
+}
